@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
-  "built_at": "2026-12-06T08:52:55.047Z",
-  "date": "2026-12-06",
-  "snapshot_date": "2026-12-06",
-  "snapshot_fingerprint": "bc79d6759315e89db1ea03de7a466777f3684b9bc83d57b56a1190a429bc397f",
+  "built_at": "2026-12-07T08:53:15.400Z",
+  "date": "2026-12-07",
+  "snapshot_date": "2026-12-07",
+  "snapshot_fingerprint": "66dfeb0f462162c64acb256e6d0a47cc56338c642603daf96e1d0efe1147a50a",
   "kdf": "PBKDF2-SHA256",
   "iterations": 400000,
-  "salt": "y6s2JIGowbOuiylk4Jz9JA==",
+  "salt": "GEnJg6J73b/Uc9lSwfFekA==",
   "cipher": "AES-256-GCM",
-  "iv": "XojDD/HG2ExpYjSH",
-  "plaintext_sha256": "a4b9d810b7eb01e9d784bc7aff0b5cfa0a89d87a9e4e3e26ac52522aed2d9051",
+  "iv": "TAoyxcOtkMD61gfX",
+  "plaintext_sha256": "b499d9745fae9855879ae93324eb4c21477f8fbe49a2b74e05da9d8817f4e72b",
   "sizes": {
-    "plaintext": 1695748,
-    "payload": 1695764,
+    "plaintext": 1695015,
+    "payload": 1695031,
     "game": 1543726,
     "latest": 113881,
-    "wire": 8577,
-    "overnight": 24655
+    "wire": 8672,
+    "overnight": 23827
   },
   "includes": {
     "latest": true,
@@ -29,8 +29,8 @@
     ]
   },
   "signed_files": [
-    "world-2026-12-06.json",
-    "world-2026-12-06.sig.json",
+    "world-2026-12-07.json",
+    "world-2026-12-07.sig.json",
     "latest.sig.json"
   ]
 }
