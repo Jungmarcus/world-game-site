@@ -1,6 +1,6 @@
 {
   "schema": "1.0",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "count": 6,
   "entries": [
     {
@@ -61,7 +61,7 @@
       "twin": true
     }
   ],
-  "fingerprint_sha256": "b751fb751a09122403b605d4bac07abd07dc498ce1afb1bf9072c25453d5f1a2",
+  "fingerprint_sha256": "cafbe3976679c5435ddbc55c4abb21abd48acb3c7bf0a62086bfffd6f009e035",
   "fingerprint_covers": [
     "schema",
     "generated",

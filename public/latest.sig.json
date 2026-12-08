@@ -1,17 +1,17 @@
 {
   "statement": {
     "schema": "wg-snapshot-signature/1",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "file": "latest.json",
-    "fingerprint_sha256": "66dfeb0f462162c64acb256e6d0a47cc56338c642603daf96e1d0efe1147a50a",
-    "source": "baseline + world-updates.json (2026-12-07, 128 countries, sha256 a1763b19b637) + conflict-updates.json (2026-12-07, 23 countries, sha256 28191b72e86b) + energy-updates.json (2026-12-07, oil/gas, sha256 fbddfde5a0bd)",
+    "fingerprint_sha256": "5bed5dbeb1e660eef414957bff96d3eab5ace955edf8c6900d3060e409df4e98",
+    "source": "baseline + world-updates.json (2026-12-08, 128 countries, sha256 61d99a4db010) + conflict-updates.json (2026-12-08, 23 countries, sha256 28191b72e86b) + energy-updates.json (2026-12-08, oil/gas, sha256 d7d417d00589)",
     "countries_count": 129,
     "markets": {
-      "oil": 93.23,
-      "gas": 10.97
+      "oil": 90.03,
+      "gas": 11.25
     }
   },
-  "signature": "vXYhNBM+giUJ4BIgxDzw6vzcCbeAJyjSNlPaqPTC8Fw59Xd7K49V82amcaInXcrSZH2QdiZWKmp12lkR9JDABw==",
+  "signature": "Kumr8uJHgcG0iTlqIWnIl0uHvDDkCqGaA3MA9Tpik2bZbrxtffWYI+oKCa8sHCjcbJ98tCWAAPGajBVWbKWCCg==",
   "key_id": "d9f5101a82f350e1",
-  "signed_at": "2026-12-07T08:53:15.273Z"
+  "signed_at": "2026-12-08T08:53:19.512Z"
 }
