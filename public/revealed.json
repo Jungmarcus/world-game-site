@@ -1,13 +1,13 @@
 {
   "schema": "1.0",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "count": 0,
   "summary": "No forecasts have resolved yet; nothing to reveal.",
   "scoreboard": {
     "by_model": {}
   },
   "revealed": [],
-  "fingerprint_sha256": "9b11e4dedf33d73141972ad0a335361129f2bc2e914165e0f4bb57bdc6f5578f",
+  "fingerprint_sha256": "7626524c8d683a2a155c78fd96ccafc369d4cde51accb3262c605ef436d4926e",
   "fingerprint_covers": [
     "schema",
     "generated",

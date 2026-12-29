@@ -1,0 +1,17 @@
+{
+  "statement": {
+    "schema": "wg-snapshot-signature/1",
+    "date": "2026-12-29",
+    "file": "world-2026-12-29.json",
+    "fingerprint_sha256": "ee1752d75531f4ace3698887b275c25e04754bb61bf82c0c33021ee6a00aa9ac",
+    "source": "baseline + world-updates.json (2026-12-29, 128 countries, sha256 272452c7d0e3) + conflict-updates.json (2026-12-29, 23 countries, sha256 42a5ff558841) + energy-updates.json (2026-12-29, oil/gas, sha256 9544c8d3e859)",
+    "countries_count": 129,
+    "markets": {
+      "oil": 89.27,
+      "gas": 9.46
+    }
+  },
+  "signature": "meRVHAelmTqv7h7SLUuWpwVBVgtPTe7hKN8VyScGBCb4whVlQEUtaV77uZsqQ2mz6canPgMhD48ebBMnetztDA==",
+  "key_id": "d9f5101a82f350e1",
+  "signed_at": "2026-12-29T18:48:23.229Z"
+}
