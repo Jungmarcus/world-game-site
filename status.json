@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "built_at": "2027-01-01T08:53:06.631Z",
-  "date": "2027-01-01",
-  "snapshot_date": "2027-01-01",
-  "snapshot_fingerprint": "c46d33a5b0a41a11807418d38f50021fc12acc4b2c2cf4415f9e6da99d435372",
+  "built_at": "2027-01-02T08:53:04.536Z",
+  "date": "2027-01-02",
+  "snapshot_date": "2027-01-02",
+  "snapshot_fingerprint": "92912e6efb5a0fd55c83ac6e636259a03f760c23684183ed50056d42608ef1b9",
   "snapshot_fingerprint_verified": true,
   "snapshot_fingerprint_note": "the fingerprint matches the snapshot's content",
   "wire_included": true,
-  "wire_date": "2027-01-01",
+  "wire_date": "2027-01-02",
   "public_files": [
     "commitments.json",
     "revealed.json",
@@ -15,7 +15,7 @@
   ],
   "health": {
     "checked": true,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "overall": "NEEDS ATTENTION",
     "overall_plain": "some data feeds need attention",
     "connectors": [
@@ -24,84 +24,84 @@
         "name": "Politics (GDELT)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "wire",
         "name": "The Wire (GDELT)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "newsdesk",
         "name": "Newsdesk (Currents/NewsData)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "conflict",
         "name": "Conflict (UCDP)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "economy",
         "name": "Economy (World Bank)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "energy",
         "name": "Energy (OilPriceAPI + EIA)",
         "verdict": "DEGRADED",
         "plain": "partly working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "sanctions",
         "name": "Sanctions (OFAC)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "notary",
         "name": "Notary (signed snapshots)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "registrar",
         "name": "Registrar (forecast commitments)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "overnight",
         "name": "Overnight brief (what changed)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "backtest",
         "name": "Backtester (does the model see the future?)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "publisher",
         "name": "Publisher (the site)",
         "verdict": "STALE",
         "plain": "did not run on time",
-        "last_run": "2026-12-31"
+        "last_run": "2027-01-01"
       },
       {
         "id": "historian",
@@ -115,14 +115,14 @@
         "name": "Archive (daily snapshots)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       },
       {
         "id": "parade",
         "name": "Daily parade (run-parade.js)",
         "verdict": "OK",
         "plain": "working",
-        "last_run": "2027-01-01"
+        "last_run": "2027-01-02"
       }
     ]
   },
